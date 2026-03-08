@@ -3,6 +3,8 @@
 `ArchiveMaster` 是一个基于 `Python + PyQt5` 的桌面批量解压工具，专注于 Windows 场景下的高效归档处理。
 它支持常见压缩格式、分卷自动识别、自定义扩展名、可选删除源文件，以及实时日志与进度反馈。
 
+![界面预览](images/main_window.png)
+
 ## Features
 
 - 批量扫描工作目录中的归档文件
